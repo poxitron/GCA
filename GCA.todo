@@ -1,0 +1,5 @@
+{TODO : Sustituir el código numérico del botón por su nombre}
+{DONE : Eliminar el Memo1 cuando la aplicación esté terminada}
+{DONE : Hacer que el OpenDialog recuerde la ruta del último archivo abierto y guardarla/cargarla del archivo .ini}
+{DONE :Buscar los procesos leyendo la lista de aplicaciones y cerrarlos al pulsar la combinación de botones del mando}
+{DONE : Eliminar la ruta y dejar solo el nombre de los ejecutables del Listbox}
